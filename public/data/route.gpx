@@ -1,0 +1,245 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="Kurviger" schemaLocation="http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/1/1/gpx.xsd http://www.garmin.com/xmlschemas/GpxExtensions/v3 http://www.garmin.com/xmlschemas/GpxExtensionsv3.xsd http://www.garmin.com/xmlschemas/TripExtensions/v1 http://www.garmin.com/xmlschemas/TripExtensionsv1.xsd" xmlns="http://www.topografix.com/GPX/1/1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/1/1/gpx.xsd http://www.garmin.com/xmlschemas/GpxExtensions/v3 http://www.garmin.com/xmlschemas/GpxExtensionsv3.xsd http://www.garmin.com/xmlschemas/TrackPointExtension/v1 http://www.garmin.com/xmlschemas/TrackPointExtensionv1.xsd http://www.garmin.com/xmlschemas/PowerExtension/v1 http://www.garmin.com/xmlschemas/PowerExtensionv1.xsd http://www.topografix.com/GPX/gpx_style/0/2 http://www.topografix.com/GPX/gpx_style/0/2/gpx_style.xsd" xmlns:gpxtpx="http://www.garmin.com/xmlschemas/TrackPointExtension/v1" xmlns:gpxx="http://www.garmin.com/xmlschemas/GpxExtensions/v3" xmlns:gpxpx="http://www.garmin.com/xmlschemas/PowerExtension/v1" xmlns:gpx_style="http://www.topografix.com/GPX/gpx_style/0/2">
+  <metadata>
+    <name>panggung/start - Kepanjen</name>
+    <author>
+      <name>gpx.studio</name>
+      <link href="https://gpx.studio"/>
+    </author>
+    <link href="https://kurviger.com">
+      <text>Kurviger.com GPX</text>
+    </link>
+    <time>2026-08-18T02:05:28.784Z</time>
+  </metadata>
+  <wpt lat="-8.138259" lon="112.584689">
+    <name>panggung/start</name>
+    <sym>Flag, Green</sym>
+    <type>start</type>
+  </wpt>
+  <wpt lat="-8.137177" lon="112.584903">
+    <name>Via Point 1</name>
+    <sym>Flag, Blue</sym>
+    <type>via</type>
+  </wpt>
+  <wpt lat="-8.136493" lon="112.578993">
+    <ele>337.55236023143556</ele>
+    <name>pos minum 1</name>
+    <sym>Drinking Water</sym>
+    <type>via</type>
+  </wpt>
+  <wpt lat="-8.136389" lon="112.578318">
+    <name>Via Point 3</name>
+    <sym>Flag, Blue</sym>
+    <type>via</type>
+  </wpt>
+  <wpt lat="-8.138208" lon="112.579017">
+    <name>Via Point 4</name>
+    <sym>Flag, Blue</sym>
+    <type>via</type>
+  </wpt>
+  <wpt lat="-8.138991" lon="112.580993">
+    <ele>339.43870209615955</ele>
+    <name>pos minum 2</name>
+    <sym>Drinking Water</sym>
+    <type>via</type>
+  </wpt>
+  <wpt lat="-8.139027" lon="112.584514">
+    <ele>339.7383551575059</ele>
+    <name>pos stempel</name>
+    <sym>Alert</sym>
+    <type>via</type>
+  </wpt>
+  <wpt lat="-8.138528" lon="112.584593">
+    <ele>340.7899420442991</ele>
+    <name>pos minum 3</name>
+    <sym>Drinking Water</sym>
+    <type>via</type>
+  </wpt>
+  <wpt lat="-8.138308" lon="112.583924">
+    <ele>340.05363271106035</ele>
+    <name>pos sedotan</name>
+    <sym>Alert</sym>
+    <type>via</type>
+  </wpt>
+  <wpt lat="-8.137186" lon="112.584034">
+    <name>Via Point 9</name>
+    <sym>Flag, Blue</sym>
+    <type>via</type>
+  </wpt>
+  <wpt lat="-8.137159" lon="112.584952">
+    <name>Via Point 10</name>
+    <sym>Flag, Blue</sym>
+    <type>via</type>
+  </wpt>
+  <wpt lat="-8.138155" lon="112.584702">
+    <name>Destination</name>
+    <sym>Flag, Red</sym>
+    <type>destination</type>
+  </wpt>
+  <trk>
+    <name>panggung/start - Kepanjen</name>
+    <trkseg>
+      <trkpt lat="-8.13826" lon="112.58466">
+        <ele>343.93</ele>
+        <time>2026-08-18T02:05:28.784Z</time>
+      </trkpt>
+      <trkpt lat="-8.13717" lon="112.58491">
+        <ele>343.29</ele>
+        <time>2026-08-18T02:05:40.211Z</time>
+      </trkpt>
+      <trkpt lat="-8.13717" lon="112.5849">
+        <ele>343.62</ele>
+        <time>2026-08-18T02:05:40.312Z</time>
+      </trkpt>
+      <trkpt lat="-8.13714" lon="112.58358">
+        <ele>339.86</ele>
+        <time>2026-08-18T02:05:53.637Z</time>
+      </trkpt>
+      <trkpt lat="-8.13683" lon="112.58112">
+        <ele>340.45</ele>
+        <time>2026-08-18T02:06:18.758Z</time>
+      </trkpt>
+      <trkpt lat="-8.13667" lon="112.58015">
+        <ele>341.99</ele>
+        <time>2026-08-18T02:06:28.731Z</time>
+      </trkpt>
+      <trkpt lat="-8.1365" lon="112.57899">
+        <ele>339.68</ele>
+        <time>2026-08-18T02:06:40.613Z</time>
+      </trkpt>
+      <trkpt lat="-8.1364" lon="112.57831">
+        <ele>339.68</ele>
+        <time>2026-08-18T02:06:47.574Z</time>
+      </trkpt>
+      <trkpt lat="-8.13639" lon="112.57827">
+        <ele>339.79</ele>
+        <time>2026-08-18T02:06:47.992Z</time>
+      </trkpt>
+      <trkpt lat="-8.13722" lon="112.57847">
+        <ele>339.49</ele>
+        <time>2026-08-18T02:06:56.718Z</time>
+      </trkpt>
+      <trkpt lat="-8.13759" lon="112.57858">
+        <ele>339.7</ele>
+        <time>2026-08-18T02:07:00.663Z</time>
+      </trkpt>
+      <trkpt lat="-8.13801" lon="112.57874">
+        <ele>338.25</ele>
+        <time>2026-08-18T02:07:05.255Z</time>
+      </trkpt>
+      <trkpt lat="-8.13813" lon="112.57881">
+        <ele>337.81</ele>
+        <time>2026-08-18T02:07:06.672Z</time>
+      </trkpt>
+      <trkpt lat="-8.13821" lon="112.57892">
+        <ele>337.47</ele>
+        <time>2026-08-18T02:07:08.055Z</time>
+      </trkpt>
+      <trkpt lat="-8.13824" lon="112.579">
+        <ele>339.44</ele>
+        <time>2026-08-18T02:07:08.921Z</time>
+      </trkpt>
+      <trkpt lat="-8.13864" lon="112.58013">
+        <ele>341.55</ele>
+        <time>2026-08-18T02:07:21.071Z</time>
+      </trkpt>
+      <trkpt lat="-8.13866" lon="112.58018">
+        <ele>341.82</ele>
+        <time>2026-08-18T02:07:21.617Z</time>
+      </trkpt>
+      <trkpt lat="-8.13884" lon="112.58071">
+        <ele>342.52</ele>
+        <time>2026-08-18T02:07:27.290Z</time>
+      </trkpt>
+      <trkpt lat="-8.13896" lon="112.581">
+        <ele>340.94</ele>
+        <time>2026-08-18T02:07:30.472Z</time>
+      </trkpt>
+      <trkpt lat="-8.13952" lon="112.58223">
+        <ele>341</ele>
+        <time>2026-08-18T02:07:44.177Z</time>
+      </trkpt>
+      <trkpt lat="-8.13966" lon="112.58287">
+        <ele>341.84</ele>
+        <time>2026-08-18T02:07:50.813Z</time>
+      </trkpt>
+      <trkpt lat="-8.13994" lon="112.58427">
+        <ele>342.37</ele>
+        <time>2026-08-18T02:08:05.272Z</time>
+      </trkpt>
+      <trkpt lat="-8.13991" lon="112.58427">
+        <ele>342.53</ele>
+        <time>2026-08-18T02:08:05.578Z</time>
+      </trkpt>
+      <trkpt lat="-8.13991" lon="112.58427">
+        <ele>342.53</ele>
+        <time>2026-08-18T02:08:05.578Z</time>
+      </trkpt>
+      <trkpt lat="-8.13902" lon="112.58448">
+        <ele>343.69</ele>
+        <time>2026-08-18T02:08:14.925Z</time>
+      </trkpt>
+      <trkpt lat="-8.13853" lon="112.58459">
+        <ele>343.69</ele>
+        <time>2026-08-18T02:08:20.059Z</time>
+      </trkpt>
+      <trkpt lat="-8.13846" lon="112.58461">
+        <ele>343.42</ele>
+        <time>2026-08-18T02:08:20.800Z</time>
+      </trkpt>
+      <trkpt lat="-8.1383" lon="112.58392">
+        <ele>342.95</ele>
+        <time>2026-08-18T02:09:03.747Z</time>
+      </trkpt>
+      <trkpt lat="-8.13827" lon="112.58375">
+        <ele>342.48</ele>
+        <time>2026-08-18T02:09:06.868Z</time>
+      </trkpt>
+      <trkpt lat="-8.13773" lon="112.5839">
+        <ele>341.89</ele>
+        <time>2026-08-18T02:09:22.857Z</time>
+      </trkpt>
+      <trkpt lat="-8.13719" lon="112.58401">
+        <ele>340.82</ele>
+        <time>2026-08-18T02:09:40.981Z</time>
+      </trkpt>
+      <trkpt lat="-8.13715" lon="112.58401">
+        <ele>340.8</ele>
+        <time>2026-08-18T02:09:42.258Z</time>
+      </trkpt>
+      <trkpt lat="-8.13717" lon="112.58491">
+        <ele>343.29</ele>
+        <time>2026-08-18T02:10:21.030Z</time>
+      </trkpt>
+      <trkpt lat="-8.13717" lon="112.58495">
+        <ele>343.02</ele>
+        <time>2026-08-18T02:10:21.934Z</time>
+      </trkpt>
+      <trkpt lat="-8.13717" lon="112.58491">
+        <ele>343.29</ele>
+        <time>2026-08-18T02:10:22.547Z</time>
+      </trkpt>
+      <trkpt lat="-8.13816" lon="112.58468">
+        <ele>345.26</ele>
+        <time>2026-08-18T02:10:32.592Z</time>
+      </trkpt>
+    </trkseg>
+  </trk>
+  <trk>
+    <name>panggung/start - Kepanjen</name>
+    <trkseg>
+      <trkpt lat="-8.13826" lon="112.58466"/>
+      <trkpt lat="-8.13717" lon="112.5849"/>
+      <trkpt lat="-8.1365" lon="112.57899"/>
+      <trkpt lat="-8.1364" lon="112.57831"/>
+      <trkpt lat="-8.13824" lon="112.579"/>
+      <trkpt lat="-8.13896" lon="112.581"/>
+      <trkpt lat="-8.13902" lon="112.58448"/>
+      <trkpt lat="-8.13853" lon="112.58459"/>
+      <trkpt lat="-8.1383" lon="112.58392"/>
+      <trkpt lat="-8.13719" lon="112.58401"/>
+      <trkpt lat="-8.13717" lon="112.58495"/>
+      <trkpt lat="-8.13816" lon="112.58468"/>
+    </trkseg>
+  </trk>
+</gpx>
